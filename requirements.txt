@@ -1,4 +1,0 @@
-python-telegram-bot[job-queue]==20.8
-requests
-python-dotenv
-google-genai
